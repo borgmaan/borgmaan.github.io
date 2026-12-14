@@ -517,8 +517,9 @@ code {
 
 .notes .curve {
   width: 100%;
+  max-width: 30rem;
   height: auto;
-  margin-top: 0.35rem;
+  margin: 0.35rem auto 0;
   color: var(--accent);
 }
 
@@ -1228,10 +1229,6 @@ code {
   .hero-grid,
   .about-grid {
     grid-template-columns: 1fr;
-  }
-
-  .notes {
-    max-width: 30rem;
   }
 
   .notes::before {
