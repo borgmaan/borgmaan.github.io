@@ -962,6 +962,33 @@ a:hover {
 :root[data-theme="dark"] .contact {
   background: var(--surface);
   border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .contact::after {
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] .contact .btn {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #101512;
+}
+
+:root[data-theme="dark"] .contact .btn:hover {
+  background: var(--copper);
+  border-color: var(--copper);
+  color: #fff;
+}
+
+:root[data-theme="dark"] .contact .text-link {
+  color: var(--ink);
+  border-bottom-color: var(--line-strong);
+}
+
+:root[data-theme="dark"] .contact .text-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
 }
 
 .contact::after {

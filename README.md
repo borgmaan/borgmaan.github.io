@@ -1,6 +1,6 @@
 # borgmaan.github.io
 
-Personal site for Andrew Borgman: analytics, biostatistics, decision science, and the occasional dovetail.
+Personal site for Andrew Borgman: analytics, biostatistics, and decision science.
 
 ## What is here
 
