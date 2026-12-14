@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://borgmaan.github.io/sitemap.xml

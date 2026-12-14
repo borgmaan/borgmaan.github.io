@@ -20,5 +20,8 @@ cv/*.toc
 .idea/
 *.swp
 
+# Local tooling / attachments
+.opencode/
+
 # Local previews
 _site/

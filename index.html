@@ -7,6 +7,7 @@
   <meta name="description" content="Andrew Borgman is a biostatistician and analytics leader working where biopharma R&amp;D, decision science, applied AI, and health systems meet.">
   <link rel="canonical" href="https://borgmaan.github.io/">
   <meta name="author" content="Andrew Borgman">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f7f4ec" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121310" media="(prefers-color-scheme: dark)">
 
@@ -14,12 +15,18 @@
   <meta property="og:title" content="Andrew Borgman — Analytics Craftsman &amp; Biostatistician">
   <meta property="og:description" content="Fifteen years turning data into decisions across biopharma R&amp;D, health systems, and academic research.">
   <meta property="og:url" content="https://borgmaan.github.io/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:site_name" content="Andrew Borgman">
+  <meta property="og:image" content="https://borgmaan.github.io/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Andrew Borgman, analytics craftsman and biostatistician">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link href="css/site.css" rel="stylesheet">
 
   <script>
@@ -59,7 +66,7 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" id="site-header">
@@ -92,8 +99,6 @@
   </header>
 
   <main id="main">
-    <a id="top"></a>
-
     <!-- ============================================================ hero -->
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-grid">
@@ -118,9 +123,7 @@
           </div>
 
           <p class="now">
-            <strong>Currently</strong> leading portfolio analytics at Biogen
-            <span class="dot-sep" aria-hidden="true">·</span> teaching R when I can
-            <span class="dot-sep" aria-hidden="true">·</span> usually outside when the laptop closes
+            <strong>Currently</strong> leading portfolio analytics at Biogen, teaching R when I can, and usually outside when the laptop closes.
           </p>
         </div>
 
@@ -153,10 +156,10 @@
             <path class="stroke" d="M20 92 C64 92 100 90 124 62 C140 41 160 18 180 18 C200 18 220 41 236 62 C260 90 296 92 340 92"></path>
             <path class="axis" d="M20 92h320"></path>
             <path class="tick" d="M126 92v5M180 92v5M234 92v5"></path>
-            <text x="20" y="107">-1&sigma;</text>
-            <text x="174" y="107">&mu;</text>
-            <text x="222" y="107">+1&sigma;</text>
-            <text x="300" y="18">N(0,1)</text>
+            <text x="126" y="107" text-anchor="middle">&minus;1&sigma;</text>
+            <text x="180" y="107" text-anchor="middle">&mu;</text>
+            <text x="234" y="107" text-anchor="middle">+1&sigma;</text>
+            <text x="340" y="18" text-anchor="end">N(0,1)</text>
           </svg>
         </aside>
       </div>
@@ -176,7 +179,7 @@
         <div class="case-grid">
           <article class="case">
             <p class="case-kicker">Platform · Bristol Myers Squibb</p>
-            <h3>DaVinci, an open-source clinical analytics platform</h3>
+            <h3><a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PRE_DV02.pdf" target="_blank" rel="noopener" aria-label="DaVinci, an open-source clinical analytics platform — read the PHUSE presentation, opens in a new tab">DaVinci, an open-source clinical analytics platform<span class="ext" aria-hidden="true">↗</span></a></h3>
             <p>Lead architect for BMS&rsquo;s R/Shiny platform for clinical trial analytics. Built the modular plug-in framework, GxP validation pipelines, automated testing, and CI/CD standards. It later grew past 435 deployed study applications and roughly $5M in annual savings; the BMS team presented it at PHUSE US Connect 2024 and PharmaSUG 2024.</p>
             <ul class="tags">
               <li>R / Shiny</li>
@@ -184,29 +187,17 @@
               <li>CI/CD</li>
               <li>Open source</li>
             </ul>
-            <span class="arrow" aria-hidden="true">
-              <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 14 14 4M6 4h8v8"></path>
-              </svg>
-            </span>
-            <a class="case-link" href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PRE_DV02.pdf" target="_blank" rel="noopener" aria-label="Read the PHUSE US Connect 2024 DaVinci presentation"></a>
           </article>
 
           <article class="case">
             <p class="case-kicker">Applied AI · Biogen</p>
-            <h3>Informed consent, answered by a RAG assistant</h3>
+            <h3><a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PAP_IC07.pdf" target="_blank" rel="noopener" aria-label="Informed consent, answered by a RAG assistant — read the award-winning PHUSE paper, opens in a new tab">Informed consent, answered by a RAG assistant<span class="ext" aria-hidden="true">↗</span></a></h3>
             <p>Technical lead for a retrieval-augmented LLM chatbot automating question-and-answer work across clinical informed consent documents. Winner of the 2024 PHUSE/FDA Innovation Challenge; partnered on internal LLM evaluation, hosting, and governance.</p>
             <ul class="tags">
               <li>RAG / LLMs</li>
               <li>Evaluation</li>
               <li>Governance</li>
             </ul>
-            <span class="arrow" aria-hidden="true">
-              <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 14 14 4M6 4h8v8"></path>
-              </svg>
-            </span>
-            <a class="case-link" href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PAP_IC07.pdf" target="_blank" rel="noopener" aria-label="Read the award-winning PHUSE paper"></a>
           </article>
 
           <article class="case">
@@ -259,7 +250,7 @@
                 <li><span class="role-title">Senior Principal Data Scientist</span> · 2022&ndash;2024</li>
               </ul>
             </div>
-            <div class="dates">2022 &mdash; Present</div>
+            <div class="dates">2022&ndash;Present</div>
           </li>
 
           <li>
@@ -274,7 +265,7 @@
               </ul>
               <p class="note">Recruited from Cytel into a BMS leadership role after two years as lead architect on DaVinci.</p>
             </div>
-            <div class="dates">2020 &mdash; 2022</div>
+            <div class="dates">2020&ndash;2022</div>
           </li>
 
           <li>
@@ -289,7 +280,7 @@
                 <li><span class="role-title">Senior Biostatistician, DeVos Cardiovascular Research</span> · 2014&ndash;2016</li>
               </ul>
             </div>
-            <div class="dates">2014 &mdash; 2020</div>
+            <div class="dates">2014&ndash;2020</div>
           </li>
 
           <li>
@@ -304,7 +295,7 @@
                 <li><span class="role-title">Statistical Analyst Intern</span> · 2011&ndash;2013</li>
               </ul>
             </div>
-            <div class="dates">2011 &mdash; 2014</div>
+            <div class="dates">2011&ndash;2014</div>
           </li>
 
           <li>
@@ -317,7 +308,7 @@
                 <li><span class="role-title">Independent consulting</span> · NGS immunogenetics, clinical lab tooling, R packages</li>
               </ul>
             </div>
-            <div class="dates">2013 &mdash; 2022</div>
+            <div class="dates">2013&ndash;2022</div>
           </li>
         </ul>
 
@@ -495,7 +486,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>&copy; 2026 Andrew Borgman. Set in Fraunces &amp; Inter. No cookies, no trackers.</p>
+      <p>&copy; 2026 Andrew Borgman. Set in Fraunces &amp; Inter. No cookies, no trackers, no third-party requests.</p>
       <ul class="footer-links">
         <li><a href="cv/andrew_borgman_cv.pdf" target="_blank" rel="noopener" aria-label="CV, PDF, opens in a new tab">CV</a></li>
         <li><a href="https://github.com/borgmaan" target="_blank" rel="me noopener">GitHub</a></li>

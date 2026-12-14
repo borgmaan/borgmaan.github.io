@@ -3,6 +3,30 @@
    Warm paper, dark ink, one deep green. No frameworks, no trackers.
    ========================================================================== */
 
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/fraunces-roman.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../fonts/fraunces-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/inter.woff2") format("woff2");
+}
+
 :root {
   color-scheme: light;
   --paper: #f7f4ec;
@@ -20,7 +44,7 @@
   --shadow: 0 24px 50px -32px rgb(23 22 15 / 0.45);
   --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   --max: 1120px;
   --gutter: clamp(1.25rem, 4vw, 2.75rem);
   --radius: 14px;
@@ -61,8 +85,18 @@ body {
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.6;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
+  font-kerning: normal;
+}
+
+h1,
+h2,
+h3,
+.pull-quote {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
 }
 
 img,
@@ -79,6 +113,11 @@ a {
 
 a:hover {
   color: var(--copper);
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
 }
 
 :focus-visible {
@@ -101,7 +140,7 @@ a:hover {
   background: var(--ink);
   color: var(--paper);
   border-radius: 6px;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
 }
 
 .skip-link:focus {
@@ -109,7 +148,8 @@ a:hover {
 }
 
 .wrap {
-  width: min(100% - (var(--gutter) * 2), var(--max));
+  width: calc(100% - (var(--gutter) * 2));
+  max-width: var(--max);
   margin-inline: auto;
 }
 
@@ -178,7 +218,7 @@ a:hover {
   align-items: center;
   gap: clamp(0.9rem, 2vw, 1.8rem);
   margin-left: auto;
-  font-size: 0.86rem;
+  font-size: 0.9rem;
   font-weight: 500;
 }
 
@@ -243,9 +283,9 @@ a:hover {
   gap: 0.7rem;
   margin: 0 0 1.1rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -287,7 +327,7 @@ a:hover {
   margin: 0;
   max-width: 46ch;
   color: var(--muted);
-  font-size: 0.98rem;
+  font-size: 1rem;
 }
 
 .btn {
@@ -374,7 +414,7 @@ a:hover {
   max-width: 52ch;
   margin: 0 0 1.9rem;
   color: var(--muted);
-  font-size: 0.98rem;
+  font-size: 1rem;
 }
 
 .hero-actions {
@@ -413,18 +453,13 @@ a:hover {
   padding-top: 1rem;
   border-top: 1px solid var(--line);
   max-width: 48ch;
-  font-size: 0.82rem;
+  font-size: 0.85rem;
   color: var(--faint);
 }
 
 .now strong {
   color: var(--muted);
   font-weight: 600;
-}
-
-.now .dot-sep {
-  padding-inline: 0.4rem;
-  color: var(--line-strong);
 }
 
 /* field-notes card */
@@ -458,8 +493,8 @@ a:hover {
   padding-bottom: 0.8rem;
   border-bottom: 1px solid var(--line);
   font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.14em;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -501,7 +536,7 @@ a:hover {
 
 .stat dd {
   margin: 0;
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   line-height: 1.35;
   color: var(--muted);
 }
@@ -534,8 +569,8 @@ a:hover {
 .notes .curve text {
   fill: var(--faint);
   font-family: var(--font-mono);
-  font-size: 6.5px;
-  letter-spacing: 0.04em;
+  font-size: 9px;
+  letter-spacing: 0;
 }
 
 /* --------------------------------------------------------------- work */
@@ -566,8 +601,8 @@ a:hover {
 .case-kicker {
   margin: 0 0 0.8rem;
   font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--copper);
 }
@@ -583,7 +618,7 @@ a:hover {
 
 .case p {
   margin: 0 0 1.2rem;
-  font-size: 0.9rem;
+  font-size: 0.94rem;
   color: var(--muted);
 }
 
@@ -601,37 +636,34 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 999px;
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.7rem;
   color: var(--muted);
   background: var(--paper);
 }
 
-.case .arrow {
-  position: absolute;
-  top: 1.35rem;
-  right: 1.35rem;
-  color: var(--line-strong);
-  transition: color 180ms ease, transform 180ms ease;
+.case h3 a {
+  color: inherit;
+  text-decoration: none;
 }
 
-.case .arrow svg {
-  width: 18px;
-  height: 18px;
-}
-
-.case:hover .arrow {
+.case h3 a:hover {
   color: var(--accent);
-  transform: translate(2px, -2px);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
 }
 
-.case-link {
-  position: absolute;
-  inset: 0;
-  border-radius: var(--radius);
+.case h3 .ext {
+  display: inline-block;
+  margin-left: 0.3em;
+  font-family: var(--font-body);
+  font-size: 0.62em;
+  color: var(--line-strong);
+  transform: translateY(-0.18em);
 }
 
-.case-link:focus-visible {
-  outline-offset: 4px;
+.case:hover h3 .ext {
+  color: var(--accent);
 }
 
 /* --------------------------------------------------------------- experience */
@@ -659,7 +691,7 @@ a:hover {
 .timeline .place {
   display: block;
   margin-top: 0.2rem;
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   font-weight: 400;
   color: var(--faint);
 }
@@ -668,7 +700,7 @@ a:hover {
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: 0.9rem;
+  font-size: 0.93rem;
   color: var(--muted);
 }
 
@@ -699,7 +731,7 @@ a:hover {
 .timeline .note {
   grid-column: 2 / 4;
   margin: 0.65rem 0 0;
-  font-size: 0.83rem;
+  font-size: 0.87rem;
   color: var(--faint);
   max-width: 70ch;
 }
@@ -733,7 +765,7 @@ a:hover {
 }
 
 .edu-item {
-  font-size: 0.9rem;
+  font-size: 0.93rem;
 }
 
 .edu-degree {
@@ -744,7 +776,7 @@ a:hover {
 .edu-school {
   display: block;
   margin-top: 0.15rem;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: var(--faint);
 }
 
@@ -780,7 +812,7 @@ a:hover {
 
 .pub p {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.94rem;
   line-height: 1.55;
   color: var(--muted);
 }
@@ -798,7 +830,7 @@ a:hover {
   display: block;
   margin-top: 0.35rem;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   letter-spacing: 0.02em;
   color: var(--faint);
 }
@@ -816,7 +848,7 @@ a:hover {
 
 .pub-foot {
   margin: 1.4rem 0 0;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   color: var(--muted);
 }
 
@@ -847,7 +879,7 @@ a:hover {
 
 .mini-card h3 span {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 400;
   color: var(--faint);
   white-space: nowrap;
@@ -856,7 +888,7 @@ a:hover {
 .mini-card p,
 .mini-card ul {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   color: var(--muted);
 }
 
@@ -879,7 +911,7 @@ a:hover {
 
 .about-grid p {
   margin: 0 0 1rem;
-  font-size: 0.98rem;
+  font-size: 1rem;
   color: var(--muted);
 }
 
@@ -908,7 +940,7 @@ a:hover {
   display: block;
   margin-top: 0.7rem;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-style: normal;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -929,7 +961,7 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--surface);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   color: var(--muted);
 }
 
@@ -939,7 +971,7 @@ a:hover {
   border-left: 2px solid var(--copper);
   background: var(--surface-2);
   border-radius: 0 8px 8px 0;
-  font-size: 0.84rem;
+  font-size: 0.88rem;
   color: var(--muted);
 }
 
@@ -999,11 +1031,13 @@ a:hover {
   width: 460px;
   height: 460px;
   border-radius: 50%;
+  border: 1px solid rgba(247, 244, 236, 0.18);
   border: 1px solid color-mix(in srgb, var(--paper) 18%, transparent);
   pointer-events: none;
 }
 
 .contact .eyebrow {
+  color: rgba(247, 244, 236, 0.62);
   color: color-mix(in srgb, var(--paper) 62%, transparent);
 }
 
@@ -1028,8 +1062,9 @@ a:hover {
 .contact p {
   max-width: 52ch;
   margin: 0 0 1.8rem;
+  color: rgba(247, 244, 236, 0.72);
   color: color-mix(in srgb, var(--paper) 72%, transparent);
-  font-size: 0.98rem;
+  font-size: 1rem;
 }
 
 :root[data-theme="dark"] .contact p {
@@ -1057,6 +1092,7 @@ a:hover {
 
 .contact .text-link {
   color: var(--paper);
+  border-bottom-color: rgba(247, 244, 236, 0.35);
   border-bottom-color: color-mix(in srgb, var(--paper) 35%, transparent);
 }
 
@@ -1071,9 +1107,10 @@ a:hover {
   gap: 0.5rem 1.4rem;
   margin: 2rem 0 0;
   padding: 1.2rem 0 0;
+  border-top: 1px solid rgba(247, 244, 236, 0.16);
   border-top: 1px solid color-mix(in srgb, var(--paper) 16%, transparent);
   list-style: none;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
 }
 
 :root[data-theme="dark"] .contact-links {
@@ -1081,6 +1118,7 @@ a:hover {
 }
 
 .contact-links a {
+  color: rgba(247, 244, 236, 0.78);
   color: color-mix(in srgb, var(--paper) 78%, transparent);
   text-decoration: none;
 }
@@ -1098,6 +1136,7 @@ a:hover {
 }
 
 .contact-links span {
+  color: rgba(247, 244, 236, 0.45);
   color: color-mix(in srgb, var(--paper) 45%, transparent);
 }
 
@@ -1110,7 +1149,7 @@ a:hover {
 .site-footer {
   padding-block: 1.8rem 2.4rem;
   border-top: 1px solid var(--line);
-  font-size: 0.76rem;
+  font-size: 0.8rem;
   color: var(--faint);
 }
 
@@ -1154,6 +1193,7 @@ a:hover {
 .error-page {
   display: grid;
   place-items: center;
+  min-height: 100vh;
   min-height: 100svh;
   padding: 2rem;
   text-align: center;
@@ -1195,7 +1235,7 @@ a:hover {
 .error-code {
   margin: 0 0 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   letter-spacing: 0.2em;
   color: var(--copper);
 }
@@ -1226,18 +1266,6 @@ a:hover {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
-  }
-}
-
-.curve .stroke {
-  stroke-dasharray: 620;
-  stroke-dashoffset: 620;
-  animation: draw 1.6s 0.25s ease-out forwards;
-}
-
-@keyframes draw {
-  to {
-    stroke-dashoffset: 0;
   }
 }
 
@@ -1301,6 +1329,19 @@ a:hover {
     grid-template-columns: 1fr;
   }
 
+  .eyebrow {
+    display: block;
+    text-wrap: balance;
+  }
+
+  .eyebrow .num {
+    margin-right: 0.55rem;
+  }
+
+  .eyebrow::after {
+    display: none;
+  }
+
   .hero h1 {
     letter-spacing: -0.03em;
   }
@@ -1342,5 +1383,29 @@ a:hover {
   .mini-card {
     break-inside: avoid;
     border-color: #ddd;
+  }
+
+  .contact {
+    background: #fff;
+    color: #000;
+    border: 1px solid #ccc;
+  }
+
+  .contact .eyebrow,
+  .contact p,
+  .contact-links a,
+  .contact-links span {
+    color: #333;
+  }
+
+  .contact .btn {
+    background: transparent;
+    color: #000;
+    border-color: #000;
+  }
+
+  .contact .text-link {
+    color: #000;
+    border-bottom-color: #999;
   }
 }
