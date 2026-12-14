@@ -884,6 +884,7 @@ code {
 }
 
 .about-grid p {
+  max-width: 33rem;
   margin: 0 0 1rem;
   font-size: 1rem;
   color: var(--muted);
@@ -899,6 +900,7 @@ code {
 }
 
 .pull-quote {
+  max-width: 33rem;
   margin: 2rem 0 0;
   padding: 1.3rem 0 0 1.4rem;
   border-top: 1px solid var(--line);
@@ -971,10 +973,6 @@ code {
   color: var(--ink);
 }
 
-:root[data-theme="dark"] .contact::after {
-  border-color: var(--line);
-}
-
 :root[data-theme="dark"] .contact .btn {
   background: var(--accent);
   border-color: var(--accent);
@@ -995,19 +993,6 @@ code {
 :root[data-theme="dark"] .contact .text-link:hover {
   color: var(--accent);
   border-bottom-color: var(--accent);
-}
-
-.contact::after {
-  content: "";
-  position: absolute;
-  right: -120px;
-  bottom: -180px;
-  width: 460px;
-  height: 460px;
-  border-radius: 50%;
-  border: 1px solid rgba(247, 244, 236, 0.18);
-  border: 1px solid color-mix(in srgb, var(--paper) 18%, transparent);
-  pointer-events: none;
 }
 
 .contact .eyebrow {
@@ -1281,10 +1266,6 @@ code {
 }
 
 @media (max-width: 720px) {
-  .site-nav {
-    display: none;
-  }
-
   .header-actions {
     margin-left: auto;
   }
@@ -1315,6 +1296,12 @@ code {
   }
 }
 
+@media (max-width: 640px) {
+  .site-nav {
+    display: none;
+  }
+}
+
 @media (max-width: 420px) {
   .stat {
     grid-template-columns: 4.4rem minmax(0, 1fr);
@@ -1332,7 +1319,6 @@ code {
   .hero-actions,
   .notes,
   .theme-toggle,
-  .contact::after,
   .site-footer {
     display: none !important;
   }
