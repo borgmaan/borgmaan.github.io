@@ -436,20 +436,6 @@ code {
   border-bottom-color: var(--accent);
 }
 
-.now {
-  margin: 2rem 0 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-  max-width: 48ch;
-  font-size: 0.85rem;
-  color: var(--faint);
-}
-
-.now strong {
-  color: var(--muted);
-  font-weight: 600;
-}
-
 /* field-notes card */
 
 .notes {
