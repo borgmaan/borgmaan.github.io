@@ -353,18 +353,6 @@ code {
   color: var(--paper);
 }
 
-.btn--ghost {
-  background: transparent;
-  color: var(--ink);
-  border-color: var(--line-strong);
-}
-
-.btn--ghost:hover {
-  background: var(--surface);
-  color: var(--accent);
-  border-color: var(--accent);
-}
-
 .btn svg {
   width: 14px;
   height: 14px;
@@ -1224,12 +1212,6 @@ code {
   stroke: var(--line-strong);
   stroke-width: 1;
   fill: none;
-}
-
-.error-inner .curve text {
-  fill: var(--faint);
-  font-family: var(--font-mono);
-  font-size: 7px;
 }
 
 .error-code {
