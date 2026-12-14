@@ -704,6 +704,50 @@ a:hover {
   max-width: 70ch;
 }
 
+.education {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.42fr) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 3rem);
+  margin-top: 2.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.edu-label {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.edu-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.edu-item {
+  font-size: 0.9rem;
+}
+
+.edu-degree {
+  display: block;
+  font-weight: 600;
+}
+
+.edu-school {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.78rem;
+  color: var(--faint);
+}
+
 /* --------------------------------------------------------------- publications */
 
 .pubs {
@@ -1203,6 +1247,11 @@ a:hover {
     grid-column: 1 / -1;
   }
 
+  .education {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
   .timeline .note {
     grid-column: auto;
   }
@@ -1218,6 +1267,10 @@ a:hover {
   }
 
   .case-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edu-list {
     grid-template-columns: 1fr;
   }
 
