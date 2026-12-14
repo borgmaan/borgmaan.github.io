@@ -515,6 +515,14 @@ code {
   color: var(--muted);
 }
 
+.stat--award dt {
+  color: var(--copper);
+}
+
+.stat--award dd {
+  color: var(--ink);
+}
+
 .notes .curve {
   width: 100%;
   max-width: 30rem;
@@ -762,6 +770,79 @@ code {
   padding: 0;
   list-style: none;
   counter-reset: pub;
+}
+
+.award-card {
+  margin: 0 0 1.5rem;
+  padding: 1.35rem 1.5rem;
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--copper);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.award-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.award-badge {
+  padding: 0.18rem 0.5rem;
+  border: 1px solid var(--copper);
+  border-radius: 999px;
+  color: var(--copper);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+}
+
+.award-card h3 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.award-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.award-card h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+.award-arrow {
+  display: inline-block;
+  margin-left: 0.3em;
+  font-family: var(--font-body);
+  font-size: 0.62em;
+  color: var(--copper);
+  transform: translateY(-0.18em);
+}
+
+.award-card h3 a:hover .award-arrow {
+  color: var(--accent);
+}
+
+.award-meta {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  color: var(--faint);
 }
 
 .pub {
