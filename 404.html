@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Andrew Borgman</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f7f4ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121310" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="/css/site.css" rel="stylesheet">
+  <script>
+    (function () {
+      var stored = null;
+      try { stored = localStorage.getItem('theme'); } catch (e) {}
+      var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = stored || (dark ? 'dark' : 'light');
+    })();
+  </script>
+</head>
+<body>
+  <main class="error-page">
+    <div class="error-inner">
+      <svg class="curve" viewBox="0 0 360 112" aria-hidden="true">
+        <path class="fill" d="M20 92 C64 92 100 90 124 62 C140 41 160 18 180 18 C200 18 220 41 236 62 C260 90 296 92 340 92 L340 92 L20 92 Z"></path>
+        <path class="stroke" d="M20 92 C64 92 100 90 124 62 C140 41 160 18 180 18 C200 18 220 41 236 62 C260 90 296 92 340 92"></path>
+        <path class="axis" d="M20 92h320"></path>
+      </svg>
+      <p class="error-code">Error 404</p>
+      <h1>This page is an outlier.</h1>
+      <p>Roughly three standard deviations from anything useful. The page you were looking for does not exist, or it has moved.</p>
+      <a class="btn" href="/">Back to the good data</a>
+    </div>
+  </main>
+</body>
+</html>

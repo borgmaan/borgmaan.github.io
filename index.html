@@ -1,334 +1,522 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<link href="//fonts.googleapis.com/css?family=Roboto:100italic,100,300italic,300,400italic,400,500italic,500,700italic,700,900italic,900" rel="stylesheet" type="text/css">
-		<meta charset="utf-8">
-		<link rel="icon" type="image/png" href="img/integral_symbol.png">
-		<title>Curriculum Vitae</title>
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="description" content="">
-		<meta name="author" content="">
-		<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
-		<link href="css/cv.css" rel="stylesheet">		
-		<link rel="stylesheet" type="text/css" media="print" href="css/cv.css">
-        <link href="bootstrap/css/bootstrap.min.css" type="text/css" media="print" rel="stylesheet">
-	</head>
-	<body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrew Borgman — Analytics Craftsman &amp; Biostatistician</title>
+  <meta name="description" content="Andrew Borgman is a biostatistician and analytics leader working where biopharma R&amp;D, decision science, applied AI, and health systems meet.">
+  <link rel="canonical" href="https://borgmaan.github.io/">
+  <meta name="author" content="Andrew Borgman">
+  <meta name="theme-color" content="#f7f4ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121310" media="(prefers-color-scheme: dark)">
 
-		<div class="platform">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Andrew Borgman — Analytics Craftsman &amp; Biostatistician">
+  <meta property="og:description" content="Fifteen years turning data into decisions across biopharma R&amp;D, health systems, and academic research.">
+  <meta property="og:url" content="https://borgmaan.github.io/">
+  <meta name="twitter:card" content="summary">
 
-			<div class="header">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="css/site.css" rel="stylesheet">
 
-		    	<div class="row">		
+  <script>
+    // Set the theme before paint so there is no flash.
+    (function () {
+      var stored = null;
+      try { stored = localStorage.getItem('theme'); } catch (e) {}
+      var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = stored || (dark ? 'dark' : 'light');
+    })();
+  </script>
 
-		        	<div class="span">
-		        		<!--<img src="img/ci_plot.svg" width="180" class="img-polaroid">-->
-		        		<img src="img/ci_plot-1.svg" width="170">
-		        	</div>
-		        	<!--/photo-->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Andrew Borgman",
+    "url": "https://borgmaan.github.io/",
+    "jobTitle": "Head, Portfolio Analytics, Forecasting & Business Intelligence",
+    "worksFor": { "@type": "Organization", "name": "Biogen" },
+    "sameAs": [
+      "https://github.com/borgmaan",
+      "https://www.linkedin.com/in/andrewborgman",
+      "https://orcid.org/0009-0005-3607-9966"
+    ],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Grand Valley State University" },
+      { "@type": "CollegeOrUniversity", "name": "Aquinas College" }
+    ],
+    "knowsAbout": [
+      "Biostatistics",
+      "Decision science",
+      "Applied AI",
+      "Health systems analytics",
+      "Statistical computing"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-		        	<div class="span margin-bottom-5">
-		        		<div class="name-text">Andrew Borgman</div>
-		        		<div class="major-text"><i>Computational Statistician</i></div>						
-		        	</div>
-		        	<!--/name-->
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Andrew Borgman, back to top">
+        <span class="mark" aria-hidden="true">AB</span>
+        <span>Andrew Borgman</span>
+      </a>
 
-		        	<div class="span pull-right">
-						<div class="span">
-							<address class="margin-bottom-5">
-							West Michigan<br>
-							West Michigan
-							</address>							
-							<abbr rel="tooltip" data-original-title="Phone">P:</abbr>&nbsp;&nbsp;phone removed<br>
-							<abbr rel="tooltip" data-original-title="Email">E:</abbr>&nbsp;&nbsp;<a href="mailto:ndrwsbrgmn@gmail.com">ndrwsbrgmn@gmail.com</a><br>
-							<abbr rel="tooltip" data-original-title="Website">W:</abbr>&nbsp;<a href="http://borgmaan.github.io/">borgmaan.github.io/</a><br>
-							<div class="margin-top-5 margin-bottom-5">
-								<a href="http://www.linkedin.com/profile/view?id=124772715&trk=nav_responsive_tab_profile" rel="tooltip" data-original-title="LinkedIn"><img src="img/linkedin.png" alt="LinkedIn" width="20"/></a>&nbsp;
-								<a href="https://github.com/borgmaan" rel="tooltip" data-original-title="GitHub"><img src="img/github-favicon.png" alt="GitHub" width="20"/></a>&nbsp;
-								<a href="http://rpubs.com/borgmaan" rel="tooltip" data-original-title="RPubs"><img src="img/favicon.ico" alt="Google Plus" width="20"/></a>
-							</div>
-						</div>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-						<a class="pdf" href="borgman-cv.pdf" target="_blank" rel="tooltip" data-original-title="Download as PDF"></a>	
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <path d="M12 2.4v2.2M12 19.4v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.4 12h2.2M19.4 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.2 14.5A8.5 8.5 0 0 1 9.5 3.8a8.5 8.5 0 1 0 10.7 10.7Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-		        	</div>
-		        	<!--/contacts-->
+  <main id="main">
+    <a id="top"></a>
 
-		      	</div>
+    <!-- ============================================================ hero -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow"><span class="num">01</span> Biostatistics · Decision science · Applied AI</p>
+          <h1 id="hero-title">Andrew Borgman<span class="dot">.</span></h1>
+          <p class="lede">I build durable statistical systems: the kind that hold up under <em>executive scrutiny</em>, regulatory review, and time.</p>
+          <p class="sub">Fifteen years across biopharma R&amp;D, health systems, and academic research. I currently lead portfolio analytics, forecasting, and business intelligence for Biogen&rsquo;s Development organization.</p>
 
-	    	</div><!-- /header -->
+          <div class="hero-actions">
+            <a class="btn" href="cv/andrew_borgman_cv.pdf" download>
+              Download CV
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 2v9M4.5 7.5 8 11l3.5-3.5M2.5 14h11"></path>
+              </svg>
+            </a>
+            <a class="text-link" href="#contact">Get in touch
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 13 13 3M6 3h7v7"></path>
+              </svg>
+            </a>
+          </div>
 
-	      	
-	      	<div class="main">  	
+          <p class="now">
+            <strong>Currently</strong> leading portfolio analytics at Biogen
+            <span class="dot-sep" aria-hidden="true">·</span> teaching R when I can
+            <span class="dot-sep" aria-hidden="true">·</span> squaring up dovetails in the garage
+          </p>
+        </div>
 
-	   			<div class="row">
-	        		<div class="span section-title">
-		        		About Me
-		        	</div>
-		        	<div class="span section-body">
-		        		Applied statistician with significant scientific computing experience. Currently working on a number of problems at the intersection of biology, computer science, and statistics. Main research focus involves developing novel statistical methods for analyzing data arising from multiple high-throughput 'omics platforms. Also keen on researching, developing, and integrating project management frameworks to enhance bioinformatics analyst productivity and facilitate project reproducibility. In a former role as lead statistician in a high-throughput genomics lab, designed and developed pipelines for conducting genome-wide association studies (GWAS) and implementing population genetics analyses using high-density SNP genotyping data. 
-		        	</div>
-	      		</div>
-	      		<!-- /objective-->
+        <aside class="notes" aria-label="Career at a glance">
+          <div class="notes-head">
+            <span>Field notes</span>
+            <span class="pin" aria-hidden="true"></span>
+            <span>2026</span>
+          </div>
+          <dl class="stats">
+            <div class="stat">
+              <dt>15 yrs</dt>
+              <dd>turning data into decisions across health care and biopharma</dd>
+            </div>
+            <div class="stat">
+              <dt>12</dt>
+              <dd>peer-reviewed papers, from oncology to cardiology to genomics</dd>
+            </div>
+            <div class="stat">
+              <dt>435+</dt>
+              <dd>clinical study apps later built on a platform I architected</dd>
+            </div>
+            <div class="stat">
+              <dt>70&thinsp;&rarr;&thinsp;20</dt>
+              <dd>legacy portfolio reports consolidated under one governance model</dd>
+            </div>
+          </dl>
+          <svg class="curve" viewBox="0 0 360 112" role="img" aria-label="A normal distribution curve with mu and one standard deviation marks">
+            <path class="fill" d="M20 92 C64 92 100 90 124 62 C140 41 160 18 180 18 C200 18 220 41 236 62 C260 90 296 92 340 92 L340 92 L20 92 Z"></path>
+            <path class="stroke" d="M20 92 C64 92 100 90 124 62 C140 41 160 18 180 18 C200 18 220 41 236 62 C260 90 296 92 340 92"></path>
+            <path class="axis" d="M20 92h320"></path>
+            <path class="tick" d="M126 92v5M180 92v5M234 92v5"></path>
+            <text x="20" y="107">-1&sigma;</text>
+            <text x="174" y="107">&mu;</text>
+            <text x="222" y="107">+1&sigma;</text>
+            <text x="300" y="18">N(0,1)</text>
+          </svg>
+        </aside>
+      </div>
+    </section>
 
-      			<div class="seperator"></div>
+    <!-- ============================================================ work -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="num">02</span> Selected work</p>
+            <h2 id="work-title">Platforms, models, and the governance that keeps them honest.</h2>
+          </div>
+          <p class="intro">A few builds that mattered. Some are software, some are statistical models, and one is mostly the unglamorous work of getting an organization to agree on a number.</p>
+        </div>
 
-      			<div class="row">
-	      			<div class="span section-title">
-		        		Work Experience
-			        </div>
-	        		
-	        		<div class="span section-body">
-		        		
-		        		<div class="clearfix">
-			        		<div class="row">
-				        		<div class="span">
-				        			<div class="item-name">Van Andel Research Institute, Grand Rapids, MI</div>
-				        			<div class="item-desc">Biostatistician – Bioinformatics & Biostatistics Core</div>
-				        		</div>	
-				        		<div class="item-period pull-right span">2013 - Present</div>
-				        	</div>
-				        	<div class="margin-top-10">	
-				        		<ul>
-									<li> Serve as the Institute's lead statistician while working as part of the Bioinformatics & Biostatistics Core </li>
-									<li> Handle basic statistical inquiries; investigate and implement advanced methodologies and study designs; conduct power analyses via exact methods or simulations</li>
-									<li> Apply machine learning algorithms to extract knowledge from high dimensional data sets</li>
-									<li> Develop intiutive data visualizations to communicate experimental outcomes</li>
-									<li> Research, implement and compare pipelines for the analysis of NGS data</li>
-									<li> Research and implement tools for integrated analysis of multiple high-throughput genomic, transcriptomic and proteomic assays</li>
-									<li> Deploy and administer GitLab backed git version control system to improve <a href="http://goo.gl/IOeGLY">project tracking and project reproducibility</a></li>
-									<li> Support and perform administrative duties on local HPC ROCKS cluster</li>
-                                    <li> Mentored by <a href="http://www.vai.org/en/vari/research-programs/lab-of-interdisciplinary-renal-oncology/lead-investigator-bio.aspx"> Dr. Kyle Furge</a>
-								</ul>
-				        	</div>
-				        </div>
+        <div class="case-grid">
+          <article class="case">
+            <p class="case-kicker">Platform · Bristol Myers Squibb</p>
+            <h3>DaVinci, an open-source clinical analytics platform</h3>
+            <p>Lead architect for BMS&rsquo;s R/Shiny platform for clinical trial analytics. Built the modular plug-in framework, GxP validation pipelines, automated testing, and CI/CD standards. It later grew past 435 deployed study applications and roughly $5M in annual savings; the BMS team presented it at PHUSE US Connect 2024 and PharmaSUG 2024.</p>
+            <ul class="tags">
+              <li>R / Shiny</li>
+              <li>GxP</li>
+              <li>CI/CD</li>
+              <li>Open source</li>
+            </ul>
+            <span class="arrow" aria-hidden="true">
+              <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 14 14 4M6 4h8v8"></path>
+              </svg>
+            </span>
+            <a class="case-link" href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PRE_DV02.pdf" target="_blank" rel="noopener" aria-label="Read the PHUSE US Connect 2024 DaVinci presentation"></a>
+          </article>
 
-				        <div class="inner-seperator"></div>
+          <article class="case">
+            <p class="case-kicker">Applied AI · Biogen</p>
+            <h3>Informed consent, answered by a RAG assistant</h3>
+            <p>Technical lead for a retrieval-augmented LLM chatbot automating question-and-answer work across clinical informed consent documents. Winner of the 2024 PHUSE/FDA Innovation Challenge; partnered on internal LLM evaluation, hosting, and governance.</p>
+            <ul class="tags">
+              <li>RAG / LLMs</li>
+              <li>Evaluation</li>
+              <li>Governance</li>
+            </ul>
+            <span class="arrow" aria-hidden="true">
+              <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 14 14 4M6 4h8v8"></path>
+              </svg>
+            </span>
+            <a class="case-link" href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PAP_IC07.pdf" target="_blank" rel="noopener" aria-label="Read the award-winning PHUSE paper"></a>
+          </article>
 
-		        		<div class="clearfix">
-			        		<div class="row">
-				        		<div class="span">
-				        			<div class="item-name">Van Andel Research Institute, Grand Rapids, MI</div>
-				        			<div class="item-desc">Statistical Analyst – Lab of Canine Genetics and Genomics</div>
-				        		</div>	
-				        		<div class="item-period pull-right span">2011-2013</div>
-				        	</div>
-				        	<div class="margin-top-10">	
-                                    <li> Lead statistician in high-throughput genomics lab</li>
-                                    <li> Designed pipelines for conducting genome-wide association studies (GWAS)</li>
-                                    <li> Implemented population genetics analyses using high density SNP genotyping data</li>
-                                    <li> Developed workflows for the analysis of whole genome and whole transcriptome next-generation sequencing data</li>
-                                    <li> Mentored by <a href="http://www.vai.org/vari/research-programs/lab-of-canine-genetics-and-genomics/lead-investigator-bio.aspx"> Dr. Mark Neff</a>
-				        	</div>
-				        </div>
+          <article class="case">
+            <p class="case-kicker">Decision science · Biogen</p>
+            <h3>Portfolio risk, made legible</h3>
+            <p>Direct probability-of-technical-and-regulatory-success (pTRS) assessments, decision framing, and MCMC simulation for clinical-phase programs, plus stochastic scenario models for executive portfolio reviews. Consolidated more than 70 legacy portfolio reports to 20 and own the reporting governance behind them.</p>
+            <ul class="tags">
+              <li>pTRS</li>
+              <li>MCMC</li>
+              <li>Decision framing</li>
+              <li>BI governance</li>
+            </ul>
+          </article>
 
-				        <div class="inner-seperator"></div>
+          <article class="case">
+            <p class="case-kicker">Population health · Spectrum Health</p>
+            <h3>Capacity, demand, and distance to care</h3>
+            <p>Built COVID-19 supply chain scenario tools, enterprise patient demand forecasts, and geospatial site-selection analyses using self-hosted OpenStreetMap drive-time routing. Earlier work included heart-failure mortality models and clinical registries linking EHR, proteomics, and flow cytometry data.</p>
+            <ul class="tags">
+              <li>Population health</li>
+              <li>Geospatial</li>
+              <li>Forecasting</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-		        		<div class="clearfix">
-			        		<div class="row">
-				        		<div class="span">
-				        			<div class="item-name">Grand Valley State University, Grand Rapids, MI</div>
-				        			<div class="item-desc">Graduate Assistant</div>
-				        		</div>	
-				        		<div class="item-period pull-right span">2011-2013</div>
-				        	</div>
-				        	<div class="margin-top-10">	
-                                <li> Helped to integrate Chalk & Wire curriculum assessment tool for department evaluation</li>
-                                <li> Performed data aggregation and statistical analysis to show curricula met NASW standards</li>
-                                <li> Provided general technical support for students and faculty</li>
-                                <li> Presented on data driven curriculum development at the <a href="http://www.nssa.us/proposals/lv_summary_2012.htm">Las Vegas National Social Science and Technology Conference</a></li>
-				        	</div>
-				        </div>
+    <!-- ============================================================ experience -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="num">03</span> Experience</p>
+            <h2 id="experience-title">A short tour of the last fifteen years.</h2>
+          </div>
+          <p class="intro">Academic research, a regional health system, and biopharma R&amp;D. Different data, same question: what decision is this analysis supposed to change?</p>
+        </div>
 
+        <ul class="timeline">
+          <li>
+            <div>
+              <span class="org">Biogen</span>
+              <span class="place">Remote</span>
+            </div>
+            <div>
+              <ul class="roles">
+                <li><span class="role-title">Head, Portfolio Analytics, Forecasting &amp; Business Intelligence</span> · 2026&ndash;present</li>
+                <li><span class="role-title">Associate Director, Decision &amp; Quality Analytics Innovation</span> · 2024&ndash;2026</li>
+                <li><span class="role-title">Senior Principal Data Scientist</span> · 2022&ndash;2024</li>
+              </ul>
+            </div>
+            <div class="dates">2022 &mdash; Present</div>
+          </li>
 
-		        	</div>	
-		        </div>	        	
-		        <!-- /education-->
+          <li>
+            <div>
+              <span class="org">Bristol Myers Squibb</span>
+              <span class="place">Remote · initially via Cytel</span>
+            </div>
+            <div>
+              <ul class="roles">
+                <li><span class="role-title">Senior Manager, Data Visualization</span> · 2021&ndash;2022</li>
+                <li><span class="role-title">Principal Statistical Programmer</span> · 2020&ndash;2021</li>
+              </ul>
+              <p class="note">Recruited from Cytel into a BMS leadership role after two years as lead architect on DaVinci.</p>
+            </div>
+            <div class="dates">2020 &mdash; 2022</div>
+          </li>
 
-		        <div class="seperator"></div>
+          <li>
+            <div>
+              <span class="org">Spectrum Health</span>
+              <span class="place">Grand Rapids, MI · now Corewell Health</span>
+            </div>
+            <div>
+              <ul class="roles">
+                <li><span class="role-title">Manager, Insights &amp; Analytics</span> · 2017&ndash;2020</li>
+                <li><span class="role-title">Lead Data Analytics Analyst</span> · 2016&ndash;2017</li>
+                <li><span class="role-title">Senior Biostatistician, DeVos Cardiovascular Research</span> · 2014&ndash;2016</li>
+              </ul>
+            </div>
+            <div class="dates">2014 &mdash; 2020</div>
+          </li>
 
-	      	  	<div class="row">
-	      			<div class="span section-title">
-		        		Education
-			        </div>
-	        		
-	        		<div class="span section-body">
-		        		
-		        		<div class="clearfix">
-			        		<div class="row">
-				        		<div class="span">
-				        			<div class="item-name">Biostatistics, M.S.</div>
-				        			<div class="item-desc">Grand Valley State University – Grand Rapids, MI</div>
-				        		</div>	
-				        		<div class="item-period pull-right span">2011 - 2013</div>
-				        	</div>
-				        	<div class="margin-top-10">	
-				        		<ul>
-									<li>Statistical Computing</li>
-									<li>High-performance Computing</li>
-                                    <li>Design of Experiments & Regression</li>
-									<li>Categorical Data Analysis</li>
-									<li>Medical & Bioinformatics</li>
-									<li>Clinical Trials</li>
-									<li>GPA: 3.97</li>
-								</ul>
-				        	</div>
-				        </div>
+          <li>
+            <div>
+              <span class="org">Van Andel Research Institute</span>
+              <span class="place">Grand Rapids, MI</span>
+            </div>
+            <div>
+              <ul class="roles">
+                <li><span class="role-title">Biostatistician II</span> · 2013&ndash;2014</li>
+                <li><span class="role-title">Biostatistician I</span> · 2013</li>
+                <li><span class="role-title">Statistical Analyst Intern</span> · 2011&ndash;2013</li>
+              </ul>
+            </div>
+            <div class="dates">2011 &mdash; 2014</div>
+          </li>
 
-			        	<div class="inner-seperator"></div>
+          <li>
+            <div>
+              <span class="org">Borgman Consulting Group, LLC</span>
+              <span class="place">Owner &amp; Principal, part-time</span>
+            </div>
+            <div>
+              <ul class="roles">
+                <li><span class="role-title">Independent consulting</span> · NGS immunogenetics, clinical lab tooling, R packages</li>
+              </ul>
+            </div>
+            <div class="dates">2013 &mdash; 2022</div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-			        	<div class="clearfix">
-			        		<div class="row">
-				        		<div class="span">
-				        			<div class="item-name">Mathematics, B.S.</div>
-				        			<div class="item-desc">Aquinas College – Grand Rapids, MI</div>
-				        		</div>	
-				        		<div class="item-period pull-right span">2007 - 2011</div>
-				        	</div>
-				        	<div class="margin-top-10">	
-				        		<ul>
-				        			<li>Focus: Actuarial Mathematics</li>
-									<li>Minors: Accounting and Physics</li>
-									<li>President of Pi Mu Epsilon Mathematics Club</li>
-									<li>GPA: 3.98 (Summa Cum Laude)</li>
-								</ul>
-				        	</div>
-				        </div>
+    <!-- ============================================================ publications -->
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="num">04</span> Publications</p>
+            <h2 id="publications-title">Evidence, in print.</h2>
+          </div>
+          <p class="intro">Twelve peer-reviewed papers across oncology, cardiology, genomics, and veterinary immunogenetics. A few favorites below; the complete record lives on ORCID.</p>
+        </div>
 
-		        	</div>	
-		        </div>	        	
-		        <!-- /education-->
+        <ol class="pubs">
+          <li class="pub">
+            <p>
+              <span class="title">Identification of BoLA alleles associated with BLV proviral load in US beef cows.</span>
+              <span class="journal">Pathogens</span>, 2022;11(10):1093.
+              <span class="meta">LaHuis et al. · <a href="https://doi.org/10.3390/pathogens11101093" target="_blank" rel="noopener">doi:10.3390/pathogens11101093</a></span>
+            </p>
+          </li>
+          <li class="pub">
+            <p>
+              <span class="title">Phenotypic selection of dairy cattle infected with bovine leukemia virus demonstrates immunogenetic resilience through NGS-based genotyping of BoLA MHC class II genes.</span>
+              <span class="journal">Pathogens</span>, 2022;11(1):104.
+              <span class="meta">Lohr et al. · <a href="https://doi.org/10.3390/pathogens11010104" target="_blank" rel="noopener">doi:10.3390/pathogens11010104</a></span>
+            </p>
+          </li>
+          <li class="pub">
+            <p>
+              <span class="title">Single-dose del Nido cardioplegia in minimally invasive aortic valve surgery.</span>
+              <span class="journal">Seminars in Thoracic and Cardiovascular Surgery</span>, 2017;29(4):471&ndash;476.
+              <span class="meta">Ziazadeh et al. · <a href="https://doi.org/10.1053/j.semtcvs.2017.10.001" target="_blank" rel="noopener">doi:10.1053/j.semtcvs.2017.10.001</a></span>
+            </p>
+          </li>
+          <li class="pub">
+            <p>
+              <span class="title">Percutaneous coronary intervention using robotics and telecommunications by an operator in a separate physical location from the patient (REMOTE-PCI).</span>
+              <span class="journal">EuroIntervention</span>, 2017;12(13):1569&ndash;1576.
+              <span class="meta">Madder et al. · <a href="https://doi.org/10.4244/EIJ-D-16-00363" target="_blank" rel="noopener">doi:10.4244/EIJ-D-16-00363</a></span>
+            </p>
+          </li>
+        </ol>
 
-		        <div class="seperator"></div>
+        <p class="pub-foot">
+          Also: <a href="https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PAP_IC07.pdf" target="_blank" rel="noopener">PHUSE US Connect 2024 proceedings</a>, winner of the PHUSE/FDA Innovation Challenge.
+          Full publication list: <a href="https://orcid.org/0009-0005-3607-9966" target="_blank" rel="me noopener">ORCID</a>.
+        </p>
+      </div>
+    </section>
 
-      			<div class="row">
-	      			<div class="span section-title">
-		        		Skills
-			        </div>
-	        		
-	        		<div class="span section-body">
-		        		
-		        		<div class="clearfix">
-			        		
-			        		<div class="subject-name">Technical</div>					        	
-					        <ul>
-								<li>R, Python, C++, C#</li>
-								<li>HTML/HTML5, CSS, JS, Django web framework</li>
-                                <li>Strong Linux skills (BASH, Sed, AWK)
-								<li>Open MP, MPI, Hadoop</li>
-								<li>MySQL, PostgeSQL, MongoDB</li>
-							</ul>
-								
-							<div class="margin-bottom-10"></div>
+    <!-- ============================================================ teaching -->
+    <section class="section" id="teaching" aria-labelledby="teaching-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="num">05</span> Teaching &amp; service</p>
+            <h2 id="teaching-title">The part I care most about.</h2>
+          </div>
+          <p class="intro">Statistics is a gatekeeper in a lot of rooms. Teaching is how I try to hand people the keys.</p>
+        </div>
 
-                            <div class="subject-name">Educational</div>                               
-                            <ul>
-                                <li>5 years of mathematical, statistical and actuarial tutoring experience</li>
-                                <li>Co-Instructor for <i>Statistics for Biologists (VAI 9006)</i> graduate course @ <a href="http://www.vai.org/vaei/graduate-school.aspx">VAIGS</a></li>
-                                <li>Research experience using <a href="http://chalkandwire.com/">Chalk & Wire</a> for data driven curriculum improvement
-                            </ul>
-                                
-                            <div class="margin-bottom-10"></div>
+        <div class="three-col">
+          <article class="mini-card">
+            <h3>Aquinas College <span>2015&ndash;2018</span></h3>
+            <p>Adjunct Lecturer in the Department of Mathematics. Designed and taught <em>MS 282: Applied Statistics with R</em> for four fall semesters, with custom open-source course materials.</p>
+            <ul>
+              <li>Course evaluations: 4.6/5.0</li>
+              <li>Instruction evaluations: 4.8/5.0</li>
+            </ul>
+          </article>
 
-				       
-				        </div>	
+          <article class="mini-card">
+            <h3>Talks &amp; panels <span>2016&ndash;2025</span></h3>
+            <ul>
+              <li>Hope College Mathematics &amp; Statistics Colloquium, 2025</li>
+              <li>GVSU College of Computing &amp; Van Andel Institute, Health AI panel, 2025</li>
+              <li>Big Data Ignite Conference, 2017</li>
+              <li>West Michigan R User Group, 2016&ndash;2022</li>
+            </ul>
+          </article>
 
-		        	</div>	
-		        </div>	        	
-		        <!-- /skills-->
+          <article class="mini-card">
+            <h3>Open source &amp; service <span>Ongoing</span></h3>
+            <ul>
+              <li>Core member, cross-industry Regulatory R Package Repository Working Group</li>
+              <li>Contributor, R Validation Hub (<code>riskmetric</code>, <code>riskassessment</code>)</li>
+              <li>Session chair, Society of Decision Professionals annual conference, 2026</li>
+              <li>Founding member, <a href="https://wmrug.org/" target="_blank" rel="noopener">West Michigan R User Group</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-		        <div class="seperator"></div>
+    <!-- ============================================================ about -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="num">06</span> About</p>
+            <h2 id="about-title">Joinery first.</h2>
+          </div>
+          <p class="intro">The short version: statistician by training, builder by temperament, fairly serious about woodworking and fairly unserious about most else.</p>
+        </div>
 
-		        <div class="row">
-		      		<div class="span section-title">
-			        	Awards & Certificates
-				    </div>
-				    <div class="span section-body">
-				    	<ul>
-							<li>GVSU Intern of The Year (2011-2012)</li>
-							<li>Outstanding Mathematics Senior Award (2011)</li>
-							<li>Outstanding Physics Student of the Year (2010)</li>
-                            <li><a href="http://www.soa.org/education/exam-req/edu-exam-p-detail.aspx">SOA Exam P</a></li>
-                            <li><a href="http://www.soa.org/education/exam-req/edu-exam-fm-detail.aspx">SOA Exam FM</a></li>
-						</ul>
-				    </div>	
-		        </div>
-		        <!-- /awards-->
+        <div class="about-grid">
+          <div>
+            <p>I think of myself as an <strong>analytics craftsman</strong>. Outside work I build furniture, and the lesson is the same: nothing holds up if the joinery underneath is sloppy.</p>
+            <p>For fifteen years I have applied that standard to health care analytics, in academic research, a regional health system, and biopharma R&amp;D. My training is in mathematics and biostatistics. My practice has become the harder problem of getting evidence, cost, and access into the room while a decision can still change.</p>
+            <p>I live in West Michigan with my family and dogs. When I am not in front of a keyboard, I am camping, cooking, or in the garage. I care about open data, open source, and making statistics legible to people who were told it was not for them.</p>
 
-		        <div class="seperator"></div>
+            <blockquote class="pull-quote">
+              &ldquo;A therapy that clears every regulatory gate and still does not reach patients is not a scientific failure. It is a policy failure.&rdquo;
+              <cite>How I think about the work</cite>
+            </blockquote>
+          </div>
 
-                <div class="row">
-                    <div class="span section-title">
-                        Publications
-                    </div>
-                    <div class="span section-body">
-                        <a href="http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0051917">Neff MW, Beck JS, Koeman JM, Boguslawski E, Kefene L, et al. (2012) Partial Deletion of the Sulfate Transporter SLC13A1 Is Associated with an Osteochondrodysplasia in the Miniature Poodle Breed. PLoS ONE 7(12): e51917. doi:10.1371/journal.pone.0051917</a>
-                    </div>
-                </div>
-                <!-- /interests-->
-                
-                <div class="seperator"></div>
+          <div>
+            <ul class="chips" aria-label="Interests">
+              <li>Woodworking</li>
+              <li>Dovetail joints</li>
+              <li>Camping</li>
+              <li>Cooking</li>
+              <li>Family &amp; dogs</li>
+              <li>Open data</li>
+              <li>Lake Michigan</li>
+              <li>R packages</li>
+              <li>Good questions</li>
+            </ul>
+            <p class="aside-note">
+              <strong>Ask me about</strong> decision framing, regulated AI, R in clinical development, teaching statistics to a room that would rather be elsewhere, or why a sharp hand plane beats a sander.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <div class="row">
-                    <div class="span section-title">
-                        Research Support
-                    </div>
-                    <div class="span section-body">
-                        <div class="subject-name">Ongoing Research Support</div>                               
-                            <b>Henry Ford Health System - Hermelin Brain Tumor Center</b><br/>
-                            <i>09/01/13 - 09/01/14</i><br/>
-                            The major goal of this project is to develop analytical techniques for integrating information gleaned from multiple high-throughput ’omics assays to identify networks/pathways suggesting novel therapeutic targets, targets of existing drugs, and combinational strategies for glioblastoma treatment.<br/>
-                            Role: Biostatistician
-                        <div class="subject-name">Completed Research Support</div>                               
-                            <b>Presidential Research Grant, Grand Valley State University</b><br/>
-                            <i>08/27/12 - 12/14/12</i><br/>
-                            The goal of this project was to leverage high-performance computing technologies to clean and analyze a large data set from an experimental offshore LiDAR buoy stationed in Lake Michigan.<br/>
-                            Role: Graduate Researcher
-                    </div>
-                </div>
-                <!-- /interests-->
-                
-                <div class="seperator"></div>
+    <!-- ============================================================ contact -->
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow"><span class="num">07</span> Contact</p>
+      <h2 id="contact-title">Let&rsquo;s build something that holds up.</h2>
+      <p>I am always glad to talk about decision science, regulated AI, health-system analytics, or teaching R to people who think it is not for them. Email is the fastest way to reach me.</p>
+      <div class="contact-actions">
+        <a class="btn" href="mailto:ndrwsbrgmn@gmail.com">
+          ndrwsbrgmn@gmail.com
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 13 13 3M6 3h7v7"></path>
+          </svg>
+        </a>
+        <a class="text-link" href="https://www.linkedin.com/in/andrewborgman" target="_blank" rel="me noopener">Message me on LinkedIn</a>
+      </div>
+      <ul class="contact-links">
+        <li><a href="https://www.linkedin.com/in/andrewborgman" target="_blank" rel="me noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/borgmaan" target="_blank" rel="me noopener">GitHub</a></li>
+        <li><a href="https://orcid.org/0009-0005-3607-9966" target="_blank" rel="me noopener">ORCID</a></li>
+        <li><a href="cv/andrew_borgman_cv.pdf" download>CV (PDF)</a></li>
+        <li><span>West Michigan, USA</span></li>
+      </ul>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Andrew Borgman. Set in Fraunces &amp; Inter. No cookies, no trackers.</p>
+      <ul class="footer-links">
+        <li><a href="cv/andrew_borgman_cv.pdf" download>CV</a></li>
+        <li><a href="https://github.com/borgmaan" target="_blank" rel="me noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/andrewborgman" target="_blank" rel="me noopener">LinkedIn</a></li>
+      </ul>
+      <p class="sig" title="A small joke for the statistically inclined">p &lt; 0.05</p>
+    </div>
+  </footer>
 
-		        <div class="row">
-		      		<div class="span section-title">
-		        		Interests
-		        	</div>
-		        	<div class="span section-body">
-			        	Grand Rapids, <a href="http://data.grcity.us/">open data</a>, camping, cooking, family and dogs.	
-			        </div>
-			    </div>
-			    <!-- /interests-->
-		        
-		        <div class="seperator"></div>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.querySelector('.theme-toggle');
+      var header = document.getElementById('site-header');
 
-		        <div class="row">
-		      		<div class="span section-title">
-		        		References
-		        	</div>
-		        	<div class="span section-body">
-			        	Available upon request.
-			        </div>
-			    </div>
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+          root.dataset.theme = next;
+          try { localStorage.setItem('theme', next); } catch (e) {}
+        });
+      }
 
-			    <div class="clearfix margin-bottom-10 pull-right">
-			    	<a class="dotted" href="javascript:;"
-			    	 onclick="jQuery('html,body').animate({scrollTop: jQuery('.header').offset().top}, 'slow');"
-			    	>	
-			    	top
-			    	</a>
-			    </div>
-
-      		</div> <!-- /main -->
-
-    	</div> <!-- /container -->
-	<script src="js/jquery-1.8.2.min.js"></script>
-	<script src="bootstrap/js/bootstrap.min.js"></script>	
-	<script>
-	jQuery(document).ready(function() {
-		jQuery('[rel="tooltip"]').tooltip({trigger : 'hover'});	
-	})
-	</script>
-	</body>
-</html>	
+      if (header) {
+        var onScroll = function () {
+          header.classList.toggle('is-stuck', window.scrollY > 8);
+        };
+        onScroll();
+        window.addEventListener('scroll', onScroll, { passive: true });
+      }
+    })();
+  </script>
+</body>
+</html>

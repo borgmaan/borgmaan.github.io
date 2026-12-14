@@ -1,8 +1,12 @@
 #!/usr/bin/env bash
+# Rebuild the public CV PDF from LaTeX source.
+set -euo pipefail
+cd "$(dirname "$0")"
 
-# Build up latest version of resume to catch any edits
-cd ~/projects/borgmaan.github.io/resume/; 
-pdflatex cv_4.tex;
-cp cv_4.pdf ~/projects/borgmaan.github.io/borgman-cv.pdf
+make -C cv
 
-
+echo
+echo "CV rebuilt: cv/andrew_borgman_cv.pdf"
+git status --short
+echo
+echo "Review the PDF, then commit and push to deploy."

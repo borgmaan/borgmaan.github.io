@@ -1,0 +1,237 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Andrew S. Borgman, M.S. — Curriculum Vitae
+% Compile with: pdflatex andrew_borgman_cv.tex (run twice for page totals)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{borgman-cv}
+
+%-------------------------------------------------------------------------------
+% Header Information
+%-------------------------------------------------------------------------------
+\cvname[M.S.]{Andrew Borgman}
+\cvsubtitle{Analytics Craftsman\cvsep Biopharma R\&D Portfolio \& Decision Science\cvsep Biostatistics \& Applied AI\cvsep Health Systems}
+\cvlocation{West Michigan}
+\cvemail{ndrwsbrgmn@gmail.com}
+\cvorcid{0009-0005-3607-9966}
+\cvgithub{borgmaan}
+\cvlinkedin{andrewborgman}
+
+\begin{document}
+\makecvheader
+
+%===============================================================================
+% EDUCATION
+%===============================================================================
+\cvsection{Education}
+
+\cveducation
+  {Grand Valley State University}{Grand Rapids, MI}
+  {M.S. in Biostatistics}{2011 -- 2013}
+  {GPA: 3.97/4.00 \textperiodcentered\ Member, Mu Sigma Rho Statistics Honor Society}
+
+\cveducation
+  {Aquinas College}{Grand Rapids, MI}
+  {B.S. in Mathematics \textnormal{(Minors: Physics \& Accounting)}}{2007 -- 2011}
+  {GPA: 3.98/4.00 (\emph{Summa Cum Laude}) \textperiodcentered\ President, Pi Mu Epsilon}
+
+%===============================================================================
+% PROFESSIONAL & LEADERSHIP EXPERIENCE
+%===============================================================================
+\cvsection{Professional \& Leadership Experience}
+
+%-------------------------------------------------------------------------------
+% BIOGEN
+%-------------------------------------------------------------------------------
+\begin{cvcompany}{Biogen}{Remote}{Dec 2022 -- Present}{4 yrs}
+
+  \begin{cvrole}{Head, Portfolio Analytics, Forecasting \& Business Intelligence}{Development Organization}{Jun 2026 -- Present}
+    \item Manage a team of 4 FTEs leading portfolio analytics, clinical forecasting, business intelligence, and R\&D insights across Biogen's Development organization.
+    \item Direct decision analytics and probability of technical and regulatory success (pTRS) assessments for clinical-phase programs, applying structured Decision Framing to pipeline investment decisions.
+    \item Lead enterprise portfolio analytics and stochastic scenario modeling (what-if projections, business development deals, growth scenarios, and portfolio trade-offs) for portfolio prioritization and executive Portfolio Reviews.
+    \item Own the R\&D scorecard process from annual target setting and value-weighted metric design through executive alignment and ongoing tracking.
+    \item Process owner for Development Portfolio Reporting's governance framework after consolidating 70+ legacy reports to 20; manage the reporting catalog, triage new requests, and continue modernizing and simplifying the BI footprint.
+    \item Lead applied AI initiatives across business intelligence and data science, building custom analytical tools for cross-functional R\&D teams.
+  \end{cvrole}
+
+  \begin{cvrole}{Associate Director, Decision \& Quality Analytics Innovation}{}{Jul 2024 -- Jun 2026}
+    \item Led analytics strategy for decision science and insights teams within Development to support data-driven program and portfolio decisions.
+    \item Built and deployed Markov Chain Monte Carlo (MCMC) simulation models to quantify technical risk and uncertainty in program and portfolio analyses.
+    \item Acted as product owner for internal AI decision analytics tools, guiding product vision, feature prioritization, and development roadmaps.
+    \item Facilitated bi-annual Portfolio Reviews for the Development Leadership Team (DLT) to inform strategic pipeline investments and resource allocation.
+    \item Co-led internal AI workshops for Statistical Sciences, Evidence Generation, and Research Statistics teams focused on translating code across SAS, Python, R, and JMP.
+  \end{cvrole}
+
+  \begin{cvrole}{Senior Principal Data Scientist}{}{Dec 2022 -- Jul 2024}
+    \item Technical lead for a Retrieval-Augmented Generation (RAG) LLM chatbot automating Q\&A over clinical informed consent documents; partnered on internal open-source LLM evaluation, hosting, and governance strategy.
+    \item Built internal processes and tooling to automate validation documentation for R packages and interactive web outputs in regulated clinical analytics.
+    \item Led development of a family of metadata-driven R packages and an interactive user interface for generating customizable Clinical Study Report (CSR) graphics.
+    \item Served as a core member of the cross-industry Regulatory R Package Repository Working Group and contributed to R Validation Hub open-source packages (\cvcode{riskmetric}, \cvcode{riskassessment}).
+  \end{cvrole}
+
+\end{cvcompany}
+
+%-------------------------------------------------------------------------------
+% BRISTOL MYERS SQUIBB (VIA CYTEL -> FTE)
+%-------------------------------------------------------------------------------
+\begin{cvcompany}{Bristol Myers Squibb \textnormal{\emph{(initially via Cytel)}}}{Remote}{Nov 2020 -- Dec 2022}{2 yrs}
+
+  \cvroleline{Senior Manager, Data Visualization}{Bristol Myers Squibb (FTE)}{Dec 2021 -- Dec 2022}
+  \cvroleline{Principal Statistical Programmer}{Cytel (embedded on BMS Data Visualization team)}{Nov 2020 -- Dec 2021}
+  \cvrolenote{Two continuous years as lead architect on BMS's open-source DaVinci clinical analytics platform; recruited into a BMS FTE leadership role after excelling as lead developer via Cytel.}
+
+  \begin{cvbullets}
+    \item Lead architect and technical lead for DaVinci, BMS's open-source R/Shiny clinical analytics platform, mentoring core developers and setting standards for version control, automated testing, environment standardization, and CI/CD. Established the production platform before departing; DaVinci subsequently scaled to 435+ deployed study applications (256+ in daily use at peak) and was presented by the BMS team at \href{https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PRE_DV02.pdf}{PHUSE US Connect 2024} and \href{https://pharmasug.org/proceedings/2024/DV/PharmaSUG-2024-DV-216.pdf}{PharmaSUG 2024}.
+    \item Designed and built DaVinci's modular Shiny plug-in framework to assemble regulatory and exploratory clinical trial outputs (TLGs and interactive review apps) from reusable modules, cutting output generation from days to hours. Rolled out TLG automation to about 5 initial teams; the capability later grew to 115+ active study deployments and \$2.8M in annual cost savings.
+    \item Built DaVinci's GxP-compliant interactive Patient Profiles platform supporting blinded and unblinded clinical review, adjudication, and third-party review with strict trial data security. Rolled out to about 20 study teams before departing, replacing an outsourced vendor tool on its way to becoming the BMS internal study standard (100+ active study profiles and approximately \$2.2M in annual cost savings).
+    \item Led design, testing, and deployment of the GxP-qualified Posit/RStudio visual analytics environment, automated R package validation pipelines (\cvcode{testthat}, \cvcode{chromote}/\cvcode{shinytest2}), and validation summary report generation.
+    \item Organized and led the Cytel R User Group.
+  \end{cvbullets}
+
+\end{cvcompany}
+
+%-------------------------------------------------------------------------------
+% SPECTRUM HEALTH (NOW COREWELL HEALTH)
+%-------------------------------------------------------------------------------
+\begin{cvcompany}{Spectrum Health \textnormal{\emph{(now Corewell Health)}}}{Grand Rapids, MI}{Dec 2014 -- Oct 2020}{5 yrs 10 mos}
+
+  \begin{cvrole}{Manager, Insights \& Analytics}{Strategic Growth \& Development}{May 2017 -- Oct 2020}
+    \item Promoted to manage and mentor a team of 3 software developers and data scientists partnering with health-system executives on strategic growth and operational analytics.
+    \item Created custom interactive web applications to support COVID-19 supply chain scenario planning for hospital operations.
+    \item Developed enterprise-wide patient demand forecasts with operational leaders to align clinical staffing to predicted demand and reduce labor costs.
+    \item Built probabilistic customer churn and lifetime value (CLV) models, and ran geospatial site-selection analyses using self-hosted OpenStreetMap routing to mass-compute drive times for new healthcare locations.
+  \end{cvrole}
+
+  \begin{cvrole}{Data Analytics Analyst, Lead}{Consumer \& Market Insights}{Jun 2016 -- May 2017}
+    \item Recruited internally to build a data science and engineering capability within Strategic Growth \& Development; founded and led a cross-functional data science working group setting analytics standards.
+    \item Built an NLP-based Shiny application tracking healthcare media trends, created probabilistic financial simulations for strategic planning, and developed proof-of-concept marketing mix models combining data across multiple functional areas.
+  \end{cvrole}
+
+  \begin{cvrole}{Senior Biostatistician}{DeVos Cardiovascular Research Program}{Dec 2014 -- Jun 2016}
+    \item Developed mortality prediction models for late-stage heart failure patients and R packages for computational drug repositioning using large public biomedical datasets.
+    \item Automated clinical research patient registries integrating EHR, proteomics, and flow cytometry (FACS) data; created custom Shiny tools for clinical trial inventory management, data quality monitoring, and experimental planning.
+    \item Provided biostatistical consulting to physicians and clinical investigators across peer-reviewed cardiovascular studies.
+  \end{cvrole}
+
+\end{cvcompany}
+
+%-------------------------------------------------------------------------------
+% VAN ANDEL RESEARCH INSTITUTE
+%-------------------------------------------------------------------------------
+\begin{cvcompany}{Van Andel Research Institute}{Grand Rapids, MI}{Dec 2011 -- Dec 2014}{3 yrs}
+
+  \cvroleline{Biostatistician II}{Bioinformatics \& Biostatistics Core}{Dec 2013 -- Dec 2014}
+  \cvroleline{Biostatistician I}{Bioinformatics \& Biostatistics Core}{Apr 2013 -- Dec 2013}
+  \cvroleline{Statistical Analyst Intern}{Lab of Canine Genetics \& Genomics}{Dec 2011 -- Apr 2013}
+  \cvrolenote{Hired into the Bioinformatics \& Biostatistics Core following graduate internship and promoted twice to lead core biostatistics consulting.}
+
+  \begin{cvbullets}
+    \item Provided biostatistical consulting to faculty at Van Andel Research Institute and Michigan State University College of Human Medicine across oncology, epigenetics, and genetics studies.
+    \item Implemented reproducible analysis pipelines for terabyte-scale genomic, transcriptomic, and proteomic datasets, genome-wide association studies (GWAS), and automated R Markdown reporting.
+    \item Built interactive Shiny applications for researchers to run statistical power simulations and explore high-dimensional sequencing datasets; taught internal introductory statistics and computing seminars.
+  \end{cvbullets}
+
+\end{cvcompany}
+
+%===============================================================================
+% INDEPENDENT BIOINFORMATICS & ANALYTICS CONSULTING
+%===============================================================================
+\cvsection{Independent Consulting}
+
+\begin{cvitem}{Borgman Consulting Group, LLC}{Owner \& Principal (Part-Time)}{2013 -- 2022}
+  \item \textbf{AntelBio (CentralStar Cooperative) (through Dec 2022):} Collaborated on bovine immunogenetics and retrovirus sequencing studies (NGS genotyping of BoLA MHC Class II alleles and Bovine Leukemia Virus proviral load), resulting in two peer-reviewed publications (\emph{Pathogens}, 2022).
+  \item \textbf{NxGen MDx (Dec 2016 -- Jan 2018):} Worked with internal bioinformatics staff to build Shiny applications for clinical laboratory operations and migrated a fragmented legacy codebase into a modular R package framework.
+\end{cvitem}
+
+%===============================================================================
+% ACADEMIC TEACHING, SPEAKING & PROFESSIONAL SERVICE
+%===============================================================================
+\cvsection{Academic Teaching, Speaking \& Professional Service}
+
+\begin{cvitem}{Aquinas College, Department of Mathematics}{Adjunct Lecturer \textperiodcentered\ Grand Rapids, MI}{Aug 2015 -- Dec 2018}
+  \item Designed and taught \href{https://github.com/borgmaan/ms282-stats-with-r}{\emph{MS 282: Applied Statistics with R}}, developing custom open-source course materials; earned strong student evaluations of 4.6/5.0 (course) and 4.8/5.0 (instruction).
+  \item Repeat guest speaker for the Aquinas College Math Club on careers in biostatistics, data science, and healthcare analytics.
+\end{cvitem}
+
+\begin{cvitem}{Selected Invited Talks \& Panels}{Academic, Industry \& Technical Conferences}{2016 -- 2025}
+  \item \textbf{GVSU College of Computing \& Van Andel Institute (Dec 2025):} Invited Industry Panelist, ``Distinguished Panel on Health AI,'' \emph{Innovation Day: AI \& Life Sciences} (Grand Rapids, MI), covering applied AI, decision science, and governance in biopharma R\&D.
+  \item \textbf{Hope College, Mathematics \& Statistics Colloquium (Jan 2025):} Invited Speaker, \emph{``Informed Consent Form Analysis with Generative AI: Enhancing Efficiency in Drug Development and Data Re-use.''}
+  \item \textbf{Big Data Ignite Conference (Fall 2017):} Speaker, \emph{``Data Science in Real Life: Tales from Bringing a New Data Science Competency to a Healthcare Organization''} (Grand Rapids, MI), covering reproducible healthcare analytics, interactive simulation portals, and hospital patient-flow network analysis.
+  \item \textbf{West Michigan R User Group (WMRUG) (2016 -- 2022):} \emph{``Beyond Basic Shiny: a Survey of R's Not Dull Web Ecosystem''} (Aug 2022, GVSU Pew Campus); \href{https://github.com/WestMichiganRUserGroup/Meeting-Materials/tree/master/20170208-Borgman-Tracking-News-Topics-with-R-and-OpenCalais}{\emph{``Tracking News Topics with R and OpenCalais''}} (Feb 2017); \emph{``Web Scraping in R with Applications to Fantasy Baseball Analytics''} (Apr 2016).
+\end{cvitem}
+
+\begin{cvitem}{Open-Source, Industry \& Community}{Working Groups \& Volunteer Service}{Ongoing}
+  \item \textbf{Cross-Industry Working Groups:} Served as a core member of the \href{https://pharmar.github.io/regulatory-r-repo-wg}{Regulatory R Package Repository Working Group} (R Validation Hub; cross-industry framework presented at R/Basel 2023 \& useR! 2024); Open-Source Contributor, R Validation Hub (\cvcode{riskmetric}, \cvcode{riskassessment}).
+  \item \textbf{Professional Groups:} Session Chair, Society of Decision Professionals (SDP) Annual Conference (Mar 2026, Boston, MA); Founding Member, \href{https://wmrug.org/}{West Michigan R User Group} (\href{https://wmrug.org/}{wmrug.org}).
+  \item \textbf{Community \& Craft:} Board service with a local homeowners association; volunteer youth soccer coach; custom woodworking and DIY projects.
+\end{cvitem}
+
+%===============================================================================
+% PEER-REVIEWED PUBLICATIONS
+%===============================================================================
+\cvsection{Peer-Reviewed Publications}
+
+\begin{cvpubs}
+  \item LaHuis CH, Benitez OJ, Droscha CJ, Singh S, \textbf{Borgman A}, Lohr CE, Bartlett PC, Taxis TM. Identification of BoLA Alleles Associated with BLV Proviral Load in US Beef Cows. \emph{Pathogens}. 2022;11(10):1093. \cvdoi{10.3390/pathogens11101093}. \cvpmid{36297150}.
+
+  \item Lohr CE, Sporer KRB, Brigham KA, Pavliscak LA, Mason MM, \textbf{Borgman A}, Ruggiero VJ, Taxis TM, Bartlett PC, Droscha CJ. Phenotypic Selection of Dairy Cattle Infected with Bovine Leukemia Virus Demonstrates Immunogenetic Resilience through NGS-Based Genotyping of BoLA MHC Class II Genes. \emph{Pathogens}. 2022;11(1):104. \cvdoi{10.3390/pathogens11010104}. \cvpmid{35056052}.
+
+  \item Ziazadeh D, Mater R, Himelhoch B, \textbf{Borgman A}, Parker JL, Willekes CL, Timek TA. Single-dose del Nido Cardioplegia in Minimally Invasive Aortic Valve Surgery. \emph{Semin Thorac Cardiovasc Surg}. 2017;29(4):471--476. \cvdoi{10.1053/j.semtcvs.2017.10.001}. \cvpmid{29104016}.
+
+  \item Madder RD, VanOosterhout S, Mulder A, Elmore M, Campbell J, \textbf{Borgman A}, Parker J, Wohns D. Impact of robotics and a suspended lead suit on physician radiation exposure during percutaneous coronary intervention. \emph{Cardiovasc Revasc Med}. 2017;18(3):190--196. \cvdoi{10.1016/j.carrev.2016.12.011}. \cvpmid{28041859}.
+
+  \item Madder RD, VanOosterhout SM, Jacoby ME, Collins JS, \textbf{Borgman AS}, Mulder AN, Elmore MA, Campbell JL, McNamara RF, Wohns DH. Percutaneous coronary intervention using a combination of robotics and telecommunications by an operator in a separate physical location from the patient: an early exploration into the feasibility of telestenting (the REMOTE-PCI study). \emph{EuroIntervention}. 2017;12(13):1569--1576. \cvdoi{10.4244/EIJ-D-16-00363}. \cvpmid{28105993}.
+
+  \item Timek T, Willekes C, Hulme O, Himelhoch B, Nadeau D, \textbf{Borgman A}, Clousing J, Kanten D, Wagner J. Propensity Matched Analysis of del Nido Cardioplegia in Adult Coronary Artery Bypass Grafting: Initial Experience With 100 Consecutive Patients. \emph{Ann Thorac Surg}. 2016;101(6):2237--2241. \cvdoi{10.1016/j.athoracsur.2015.12.058}. \cvpmid{27016843}.
+
+  \item Sameni M, Tovar EA, Essenburg CJ, Chalasani A, Linklater ES, \textbf{Borgman A}, Cherba DM, Anbalagan A, Winn ME, Graveel CR, Sloane BF. Cabozantinib (XL184) Inhibits Growth and Invasion of Preclinical TNBC Models. \emph{Clin Cancer Res}. 2016;22(4):923--934. \cvdoi{10.1158/1078-0432.CCR-15-0187}. \cvpmid{26432786}.
+
+  \item Madder RD, Khan M, Husaini M, Chi M, Dionne S, VanOosterhout S, \textbf{Borgman A}, Collins JS, Jacoby M. Combined Near-Infrared Spectroscopy and Intravascular Ultrasound Imaging of Pre-Existing Coronary Artery Stents: Can Near-Infrared Spectroscopy Reliably Detect Neoatherosclerosis? \emph{Circ Cardiovasc Imaging}. 2016;9(1):e003576. \cvdoi{10.1161/CIRCIMAGING.115.003576}. \cvpmid{26729855}.
+
+  \item Tarnawski L, Xian X, Monnerat G, Macaulay IC, Malan D, \textbf{Borgman A}, Wu SM, Fleischmann BK, Jovinge S. Integrin Based Isolation Enables Purification of Murine Lineage Committed Cardiomyocytes. \emph{PLoS One}. 2015;10(8):e0135880. \cvdoi{10.1371/journal.pone.0135880}. \cvpmid{26323090}.
+
+  \item Peacock JD, Dykema KJ, Toriello HV, Mooney MR, Scholten DJ 2nd, Winn ME, \textbf{Borgman A}, Duesbery NS, Hiemenga JA, Liu C, Campbell S, Nickoloff BP, Williams BO, Steensma M. Oculoectodermal syndrome is a mosaic RASopathy associated with KRAS alterations. \emph{Am J Med Genet A}. 2015;167(7):1429--1435. \cvdoi{10.1002/ajmg.a.37048}. \cvpmid{25808193}.
+
+  \item Monsma DJ, Cherba DM, Eugster EE, Dylewski DL, Davidson PT, Peterson CA, \textbf{Borgman AS}, Winn ME, Dykema KJ, Webb CP, MacKeigan JP, Duesbery NS, Nickoloff BJ, Monks NR. Melanoma patient derived xenografts acquire distinct Vemurafenib resistance mechanisms. \emph{Am J Cancer Res}. 2015;5(4):1507--1518. \cvpmid{26101714}; \cvpmcid{PMC4473327}.
+
+  \item Neff MW, Beck JS, Koeman JM, Boguslawski E, Kefene L, \textbf{Borgman A}, Ruhe AL. Partial deletion of the sulfate transporter SLC13A1 is associated with an osteochondrodysplasia in the Miniature Poodle breed. \emph{PLoS One}. 2012;7(12):e51917. \cvdoi{10.1371/journal.pone.0051917}. \cvpmid{23300579}.
+\end{cvpubs}
+
+%===============================================================================
+% CONFERENCE PROCEEDINGS
+%===============================================================================
+\cvsection{Conference Proceedings}
+
+\begin{cvproceedings}
+  \item Liu H, \textbf{Borgman A}, Gagnon J, Boisvert D, Valian H. Revolutionizing Informed Consent Form Analysis with Generative AI: Enhancing Efficiency in Drug Development and Data Re-use. \emph{PHUSE US Connect 2024 Proceedings} (Winner, PHUSE/FDA Innovation Challenge; Paper IC07); Feb 25--28, 2024; Bethesda, MD. {\cvlinkstyle\href{https://phuse.s3.eu-central-1.amazonaws.com/Archive/2024/Connect/US/Bethesda/PAP_IC07.pdf}{PHUSE Archive PDF}}.
+\end{cvproceedings}
+
+%===============================================================================
+% CERTIFICATIONS & HONORS
+%===============================================================================
+\cvsection{Certifications \& Honors}
+
+\cvline{Winner, PHUSE/FDA Innovation Challenge}{PHUSE US Connect (Application of AI/ML Methodologies)}{2024}
+\cvline{Epic EHR Clarity \& Caboodle Data Model Certifications}{Epic Systems}{2017 -- 2018}
+\cvline{Society of Actuaries (SOA) Exams P \& FM}{Probability (2010) \& Financial Mathematics (2011)}{2010 -- 2011}
+\cvline{Presidential Research Grant Recipient}{Grand Valley State University}{2012}
+\cvline{Intern of the Year}{Grand Valley State University}{2011 -- 2012}
+\cvline{Outstanding Mathematics Senior Award}{Aquinas College}{2011}
+\cvline{Outstanding Physics Student of the Year}{Aquinas College}{2010}
+
+%===============================================================================
+% TECHNICAL COMPETENCIES & PUBLIC CODE
+%===============================================================================
+\cvsection{Technical Competencies \& Public Code}
+
+\begin{cvskills}
+  Languages \& Modeling & R (\cvcode{Shiny}, \cvcode{tidyverse}, \cvcode{ellmer}, \cvcode{Bioconductor}), Python, SQL, SAS, JavaScript, C++, Bash/Shell; MCMC/Bayesian simulation, forecasting, survival modeling, NLP \\[3pt]
+  AI \& Agentic Systems & Agentic software development, agentic data analysis, general agentic workflow automation, RAG/LLMs, LLM evaluation \& governance \\[3pt]
+  Data Platforms \& BI  & Snowflake, \cvcode{dbt}, Power BI, Databricks, Posit Professional Products (Connect, Workbench), PostgreSQL, MS SQL Server, Oracle, MySQL, SQLite \\[3pt]
+  Geospatial \& Mapping & Spatial analytics, self-hosted OpenStreetMap drive-time routing, open-source GIS (\cvcode{sf}, \cvcode{terra}, \cvcode{leaflet}, \cvcode{tidycensus}, \cvcode{GDAL}), PostGIS, QGIS \\[3pt]
+  Engineering \& Cloud  & AWS, Docker, Podman, Git/GitHub Actions, CI/CD, GxP Validation (\cvcode{testthat}, \cvcode{shinytest2}), Slurm, SGE, MPI, OpenMP \\[3pt]
+  Public Repositories   & {\ttfamily\fontsize{8.7}{10.8}\selectfont\href{https://github.com/borgmaan}{github.com/borgmaan}\cvsep\href{https://github.com/JovingeLabSoftware}{github.com/JovingeLabSoftware}\cvsep\href{https://orcid.org/0009-0005-3607-9966}{orcid.org/0009-0005-3607-9966}}
+\end{cvskills}
+
+\cvmapcolophon
+
+\end{document}

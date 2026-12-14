@@ -1,0 +1,24 @@
+# Local working materials — never publish
+tmp/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# LaTeX build artifacts (the compiled PDF is published)
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk
+cv/*.synctex.gz
+cv/*.toc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local previews
+_site/
