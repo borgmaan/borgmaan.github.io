@@ -223,9 +223,16 @@ a:hover {
   height: 16px;
 }
 
-:root[data-theme="light"] .icon-moon,
+.icon-moon {
+  display: none;
+}
+
 :root[data-theme="dark"] .icon-sun {
   display: none;
+}
+
+:root[data-theme="dark"] .icon-moon {
+  display: block;
 }
 
 /* --------------------------------------------------------------- shared bits */
